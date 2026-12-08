@@ -16,8 +16,8 @@ Rust port of [jeffersongoncalves/laravel-quebec-consent](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-quebec = "0.1"
-laravel-rust-quebec-consent = "0.1"
+jeffersongoncalves-laravel-rust-quebec = "0.1"
+jeffersongoncalves-laravel-rust-quebec-consent = "0.1"
 ```
 
 ```rust
